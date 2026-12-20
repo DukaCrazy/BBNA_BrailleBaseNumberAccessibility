@@ -25,7 +25,7 @@ else:
             print('BBNA - Braille Base Number Accessibilityをご利用いただき、ありがとうございました！')
         else:
             try:
-                outputText = bbp.convert_text_to_braille_data(inputStr,6)
+                outputText = bbj.convert_text_to_braille_data(inputStr,6)
                 print("テキストの開始：")
                 print("")
                 print(outputText)
