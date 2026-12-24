@@ -1,6 +1,6 @@
 from braille import *
 
-#layer = 0
+inputStr = 0
 
 print("B B N A , versão em português.")
 
@@ -21,6 +21,3 @@ while inputStr != ' x':
             print('Desculpe, essa letra ou esse texto não está cadastrado no sistema.')
 
             
-
-
-
